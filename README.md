@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/header.jpg" alt="Rainy night pixel art window banner" width="100%" />
+</p>
+
 # Hi, I'm Trọng Nghĩa 👋
 
 **Final-year Computer Science Student @ HCMUT (BKU) · Backend & Full-stack Developer**
